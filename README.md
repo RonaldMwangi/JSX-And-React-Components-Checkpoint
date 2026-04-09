@@ -1,16 +1,97 @@
-# React + Vite
+# 🛍️ Product Card App (Vite + React + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple React application built using **Vite** and styled with **Tailwind CSS**. It demonstrates the use of **components**, **JSX**, and **conditional rendering** to display a product card.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- ⚡ Built with Vite (fast development environment)
+- 🎨 Styled using Tailwind CSS
+- 🧩 Component-based architecture
+- 📦 Centralized product data
+- 🔁 Conditional rendering (dynamic greeting + image)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+src/
+│
+├── components/
+│ ├── Name.jsx
+│ ├── Price.jsx
+│ ├── Description.jsx
+│ └── Image.jsx
+│
+├── product.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+
+## 📦 Product Data
+
+The product information is stored in:
+
+It includes:
+- Product name
+- Price
+- Description
+- Image URL
+
+---
+
+## 🧩 Components
+
+The app is divided into reusable components:
+
+- **Name.jsx** → Displays product name  
+- **Price.jsx** → Displays product price  
+- **Description.jsx** → Displays product description  
+- **Image.jsx** → Displays product image  
+
+Each component imports the product data and renders specific details.
+
+---
+
+## 🧠 Main App
+
+The `App.jsx` file:
+
+- Combines all components into a styled product card
+- Displays a greeting message:
+  - `"Hello, Alex"` (if name is provided)
+  - `"Hello, there!"` (if no name)
+- Shows a profile image only if a name exists
+
+---
+
+## 🎨 Styling
+
+- Tailwind CSS is used for all styling
+- Responsive and modern UI design
+- Hover effects and smooth transitions
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Create the project
+```bash
+
+npm create vite@latest product-card
+cd product-card
+npm install
+
+
+
+
+### 2. Configure Tailwind
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+### 3. Run the App`
+```
+npm run dev
