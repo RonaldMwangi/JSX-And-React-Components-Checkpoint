@@ -36,6 +36,7 @@ src/
 The product information is stored in:
 
 It includes:
+
 - Product name
 - Price
 - Description
@@ -47,10 +48,10 @@ It includes:
 
 The app is divided into reusable components:
 
-- **Name.jsx** → Displays product name  
-- **Price.jsx** → Displays product price  
-- **Description.jsx** → Displays product description  
-- **Image.jsx** → Displays product image  
+- **Name.jsx** → Displays product name
+- **Price.jsx** → Displays product price
+- **Description.jsx** → Displays product description
+- **Image.jsx** → Displays product image
 
 Each component imports the product data and renders specific details.
 
@@ -62,7 +63,7 @@ The `App.jsx` file:
 
 - Combines all components into a styled product card
 - Displays a greeting message:
-  - `"Hello, Alex"` (if name is provided)
+  - `"Hello, Ronald"` (if name is provided)
   - `"Hello, there!"` (if no name)
 - Shows a profile image only if a name exists
 
@@ -79,6 +80,7 @@ The `App.jsx` file:
 ## ⚙️ Installation & Setup
 
 ### 1. Create the project
+
 ```bash
 
 npm create vite@latest product-card
@@ -94,4 +96,5 @@ npx tailwindcss init -p
 
 ### 3. Run the App`
 ```
+
 npm run dev
